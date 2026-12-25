@@ -4,16 +4,6 @@ An interactive Power BI dashboard analyzing BlinkIt grocery sales performance ac
 
 ## Project Structure
 
-```text
-blinkit-sales-dashboard/
-├── dashboard/
-│   ├── BlinkIt_Dashboard.pbix
-│   └── BlinkIt_Dashboard.pdf
-├── data/
-│   └── blinkit_grocery_dataset.xlsx
-└── README.md
-```
-
 ## Dataset
 
 - **File:** `data/blinkit_grocery_dataset.xlsx` (sheet: `BlinkIT Grocery Data`)
