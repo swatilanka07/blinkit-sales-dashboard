@@ -7,7 +7,8 @@ An interactive Power BI dashboard analyzing BlinkIt grocery sales performance ac
 ```text
 blinkit-sales-dashboard/
 ├── dashboard/
-│   └── BlinkIt_Dashboard.pbix
+│   ├── BlinkIt_Dashboard.pbix
+│   └── BlinkIt_Dashboard.pdf
 ├── data/
 │   └── blinkit_grocery_dataset.xlsx
 └── README.md
@@ -33,6 +34,7 @@ Single-page interactive Power BI report featuring:
 
 ## How to View
 
+- **Quick Preview (no Power BI required):** View [dashboard/BlinkIt_Dashboard.pdf](dashboard/BlinkIt_Dashboard.pdf) directly on GitHub.
 1. Install [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (Windows).
 2. Download and open `dashboard/BlinkIt_Dashboard.pbix`.
 3. If prompted for the data source path, point it to your local copy of `data/blinkit_grocery_dataset.xlsx`.
